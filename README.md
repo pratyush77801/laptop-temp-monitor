@@ -4,6 +4,13 @@ A small desk display that shows my laptop's CPU/GPU temperature and fan speed li
 plus the room temperature, on a 0.96" OLED driven by an ESP32. The laptop sends the
 data over USB or Wi-Fi, and the ESP32 can switch on a cooling fan when the CPU runs hot.
 
+## Photos
+
+<img src="docs/IMG_8782.jpeg" width="32%"> <img src="docs/IMG_8783.jpeg" width="32%"> <img src="docs/IMG_8784.jpeg" width="32%">
+<img src="docs/IMG_8785.jpeg" width="32%"> <img src="docs/IMG_8786.jpeg" width="32%">
+
+Laptop page · 1-hour CPU graph · System stats · Room temperature · Fan + Wi-Fi
+
 ## Features
 - Live CPU temperature with a heat bar and OK / WARM / HOT! status (screen flashes above 85 °C)
 - GPU temperature and fan RPM (when the laptop reports them)
